@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff5f7" />
+    <title>Chapter 25.0 — A Love Letter to Myself</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+    <div class="floaties" aria-hidden="true">
+      <span class="floaty bow bow-one">🎀</span
+      ><span class="floaty heart heart-one">♡</span>
+      <span class="floaty sparkle sparkle-one">✦</span
+      ><span class="floaty bow bow-two">🎀</span>
+      <span class="floaty sparkle sparkle-two">✧</span
+      ><span class="floaty heart heart-two">♡</span>
+      <span class="floaty sparkle sparkle-three">✦</span>
+    </div>
+
+    <main class="birthday-shell">
+      <div class="topline">
+        <span class="status-dot"></span> A LITTLE WEBSITE, MADE WITH LOVE
+        <span class="topline-year">EST. 2001 · VERSION 25.0</span>
+      </div>
+
+      <section class="intro" id="intro">
+        <p class="eyebrow">✿ a tiny surprise for someone special ✿</p>
+        <h1>To me, <em>with love.</em></h1>
+        <p class="intro-copy">
+          A little reminder of how far I've come,<br />and all the beautiful
+          things still waiting for me.
+        </p>
+
+        <button
+          class="gift-button"
+          id="giftButton"
+          aria-label="Open your birthday gift"
+        >
+          <span class="gift-halo"></span>
+          <span class="gift-bow">🎀</span>
+          <span class="gift-box"
+            ><span class="gift-lid"></span><span class="gift-ribbon"></span
+            ><span class="gift-shine">✧</span></span
+          >
+          <span class="gift-caption">a little gift for you</span>
+        </button>
+        <p class="click-hint" id="clickHint">
+          <span>↓</span> TAP THE GIFT TO OPEN <span>↓</span>
+        </p>
+        <p class="tiny-note">
+          P.S. You made it here. That's already something to celebrate. ♡
+        </p>
+      </section>
+
+      <section class="reveal" id="reveal" hidden aria-live="polite">
+        <p class="eyebrow">✧ a new chapter begins ✧</p>
+        <div class="hero-photo-wrap">
+          <div class="photo-tape"></div>
+          <div class="hero-photo" id="heroPhoto">
+            <img
+              src="{{ url_for('static', filename='images/hero-photo.jpeg') }}"
+              alt="A photo of me, smiling and happy on my birthday."
+              class="hero-image"
+            />
+          </div>
+          <span class="photo-doodle doodle-left">✿</span
+          ><span class="photo-doodle doodle-right">✧</span>
+        </div>
+        <p class="birthday-kicker">IT'S MY BIRTHDAY!</p>
+        <h2 class="birthday-title">HAPPY <span>25!</span></h2>
+        <p class="birthday-subtitle">
+          25 years of living, learning, dreaming<br />and becoming. ♡
+        </p>
+        <div class="mini-terminal">
+          <span class="terminal-dot"></span><span class="terminal-dot"></span
+          ><span class="terminal-dot"></span>
+          <p>
+            &gt; version 25.0 successfully deployed<span class="cursor">_</span>
+          </p>
+        </div>
+        <a class="primary-button" href="/memories"
+          >ENTER MY CHAPTER 25 <span>↗</span></a
+        >
+        <p class="footer-whisper">made by me, for me — with all my heart</p>
+      </section>
+      <footer>CHAPTER 25.0 <span>✿</span> A LOVE LETTER TO MYSELF</footer>
+    </main>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </body>
+</html>
